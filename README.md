@@ -1,1 +1,1 @@
-Public pages for the planiet app: privacy policy and support.
+Public pages for the Planiet app: privacy policy and support.
